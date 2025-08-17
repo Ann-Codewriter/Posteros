@@ -438,7 +438,7 @@ input, select {
     border: 0.06rem solid black;
 }
 
-@media (max-width: 25rem) {
+@media (max-width: 640px) {
 .toggle-btn {
     display: block;
     width: 100%;
