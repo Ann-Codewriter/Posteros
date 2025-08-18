@@ -33,8 +33,33 @@
           </ul>
           <button class="nav-btn">Join Us</button>
         </div>
-        <div class="toggle-btn">
+
+        <!-- <div class="toggle-btn">
           <i class="fa-solid fa-bars"></i>
+        </div> -->
+
+        <div class="mobile-popover">
+          <button popovertarget="mobile-menu" id="menu-open">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div popover id="mobile-menu" class="mobileMenuPopover">
+            <button
+              popovertarget="mobile-menu"
+              popovertargetaction="hide"
+              id="menu-close"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <nav class="mobile-nav">
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+              </ul>
+              <button class="mobile-navbtn">Join Us</button>
+            </nav>
+          </div>
         </div>
       </div>
 
