@@ -485,6 +485,7 @@ input, select {
     display: flex;
     flex-direction: column;
     width: 100%;
+    padding: 0 24px;
     gap: 2rem;
 }
 
@@ -497,12 +498,12 @@ input, select {
 
 .hero-texts h1 {
     width: 100%;
-    max-width: 19.1rem;
+    max-width: 100%;
     font-weight: 600;
     font-size: 2.3rem;
     line-height: 3rem;
     text-transform: capitalize;
-    margin: 2rem 2rem 0 2rem;
+    margin-top: 2rem;
 }
 
 .hero-texts p {
@@ -518,7 +519,9 @@ input, select {
     display: flex;
     flex-direction: column;
     align-content: center;
-    margin: 0 6.4rem;
+    width: 100%;
+    max-width: 159px;
+    margin: 0 auto;
     gap: 1.3rem;
     padding: 0;
 }
@@ -528,7 +531,7 @@ input, select {
     font-size: 1.25rem;
     line-height: 1.3rem;
     width: 100%;
-    padding: 0.8rem 2.6rem;
+    padding: 0.8rem 0;
 }
 
 .learn-nmore {
@@ -536,7 +539,7 @@ input, select {
     font-size: 1rem;
     line-height: 1.3rem;
     width: 100%;
-    padding: 0.8rem 1.5rem;
+    padding: 0.8rem 0;
 }
 
 .join-us:hover {
@@ -631,8 +634,8 @@ input, select {
     text-transform: capitalize;
     text-align: center;
     width: 100%;
-    max-width: 17.8rem;
-    margin: 0 3.2rem 4rem 3.2rem;
+    max-width: 100%;
+    margin-bottom: 64px;
 }
 
 .services-cards {
@@ -656,13 +659,14 @@ input, select {
     text-align: center;
     margin: 0 auto;
     width: 100%;
-    max-width: 28rem;
+    max-width: 100%;
 }
 
 .how-heading {
     font-weight: 600;
     font-size: 1.5rem;
     margin-bottom: 1rem;
+    padding: 0 24px;
     text-transform: capitalize;
 }
 
@@ -670,6 +674,7 @@ input, select {
     text-transform: lowercase;
     font-weight: 400;
     font-size: 1rem;
+    padding: 0 24px;
     padding-bottom: 2rem;
 }
 
